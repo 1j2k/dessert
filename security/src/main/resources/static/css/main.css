@@ -1,0 +1,4 @@
+form #username{background: url("/image/man.png") no-repeat ;
+    background-position: 92% center;background-size:15px;}
+form #password{background: url("/image/key.png") no-repeat ;
+    background-position: 92% center;background-size:15px;}

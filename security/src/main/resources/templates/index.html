@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      xmlns:sec="http://www.thymeleaf.org/thymeleaf-extras-springsecurity6">
+<head>
+    <meta charset="UTF-8">
+    <title>首页</title>
+</head>
+<body>
+<h3>欢迎</h3>
+<a th:href="@{/normal}" href="/normal" sec:authorize="hasRole('normal')">普通用户入口</a><br>
+<a th:href="@{/vip}" href="/vip" sec:authorize="hasRole('vip')">VIP用户入口</a><br>
+<a th:href="@{/admin}" href="/admin" sec:authorize="hasRole('admin')">管理用户入口</a>
+<form th:action="@{/applogout}" method="post">
+    <button type="submit">退出</button>
+</form>
+</body>
+</html>
